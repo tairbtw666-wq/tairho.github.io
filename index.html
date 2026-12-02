@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ИИ: как пользоваться безопасно</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.6;
+    color: #1a1a2e;
+    background: #f8f9fa;
+  }
+  .container { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+  section {
+    padding: 60px 0;
+    border-bottom: 1px solid #e0e0e0;
+  }
+  section:last-child { border-bottom: none; }
+  .num {
+    font-size: 48px;
+    font-weight: 800;
+    color: #ff6b35;
+    line-height: 1;
+    margin-bottom: 10px;
+  }
+  h1 { font-size: 32px; margin-bottom: 16px; line-height: 1.2; }
+  h2 { font-size: 24px; margin-bottom: 14px; line-height: 1.3; }
+  p { font-size: 17px; margin-bottom: 14px; color: #333; }
+  .accent { color: #ff6b35; font-weight: 600; }
+  .card {
+    background: #fff;
+    border-left: 4px solid #ff6b35;
+    padding: 16px 20px;
+    margin: 16px 0;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .card strong { color: #1a1a2e; }
+  ul { margin: 12px 0 12px 24px; }
+  li { font-size: 17px; margin-bottom: 8px; }
+  .services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 16px 0;
+  }
+  .service {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 20px;
+    padding: 6px 16px;
+    font-size: 15px;
+    color: #1a1a2e;
+  }
+  .service .tag {
+    font-size: 12px;
+    color: #ff6b35;
+    font-weight: 600;
+    margin-left: 6px;
+  }
+  .checklist { list-style: none; margin-left: 0; }
+  .checklist li {
+    padding: 12px 16px;
+    background: #fff;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    border: 1px solid #e0e0e0;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  .checklist li:hover { border-color: #ff6b35; }
+  .checklist li.done {
+    background: #fff5f0;
+    border-color: #ff6b35;
+    text-decoration: line-through;
+    color: #888;
+  }
+  .hero {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    color: #fff;
+    padding: 80px 0 60px;
+    text-align: center;
+  }
+  .hero h1 { color: #fff; font-size: 36px; }
+  .hero p { color: #c0c0d0; font-size: 18px; }
+  .footer {
+    background: #1a1a2e;
+    color: #c0c0d0;
+    padding: 40px 0;
+    text-align: center;
+    font-size: 14px;
+  }
+  .big {
+    font-size: 64px;
+    font-weight: 800;
+    color: #ff6b35;
+    text-align: center;
+    margin: 20px 0;
+  }
+  .qr-box {
+    background: #fff;
+    border: 2px dashed #ff6b35;
+    border-radius: 12px;
+    padding: 24px;
+    text-align: center;
+    margin: 24px 0;
+  }
+  .qr-box img { max-width: 180px; height: auto; }
+  .qr-box p { font-size: 14px; color: #666; margin-top: 12px; }
+  @media (max-width: 600px) {
+    .hero h1 { font-size: 26px; }
+    h1 { font-size: 24px; }
+    h2 { font-size: 20px; }
+    .num { font-size: 36px; }
+    .big { font-size: 48px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="container">
+    <h1>ИИ: как пользоваться безопасно</h1>
+    <p>Памятка для школьника. Читается за 5 минут.</p>
+  </div>
+</div>
+
+<div class="container">
+
+  <section>
+    <div class="num">01</div>
+    <h2>ИИ уже здесь</h2>
+    <p>Вы используете его ежедневно, даже если не замечаете: рекомендации видео, голосовой помощник, автодополнение в поиске. Вот сервисы, с которыми вы уже сталкивались:</p>
+    <div class="services">
+      <span class="service">ChatGPT <span class="tag">текст</span></span>
+      <span class="service">Алиса <span class="tag">голос</span></span>
+      <span class="service">Siri <span class="tag">голос</span></span>
+      <span class="service">Google Assistant <span class="tag">голос</span></span>
+      <span class="service">YandexGPT <span class="tag">текст</span></span>
+      <span class="service">GigaChat <span class="tag">текст</span></span>
+      <span class="service">Kandinsky <span class="tag">картинки</span></span>
+      <span class="service">Midjourney <span class="tag">картинки</span></span>
+      <span class="service">DeepSeek <span class="tag">текст</span></span>
+    </div>
+    <p>Вопрос не в том, пользоваться ли ими, а в том, <span class="accent">как делать это безопасно</span>.</p>
+  </section>
+
+  <section>
+    <div class="num">02</div>
+    <h2>Как ИИ отвечает</h2>
+    <p>Модель не «знает» факты. Она предсказывает <span class="accent">наиболее вероятное</span> продолжение текста на основе того, чему её научили. Поэтому уверенный тон ответа не гарантирует его правильность.</p>
+    <div class="card">
+      <strong>«Галлюцинация»</strong> — уверенно выданный, но ложный ответ. Модель конструирует его, когда точных данных в обучении не было.
+    </div>
+  </section>
+
+  <section>
+    <div class="num">03</div>
+    <h2>Риск: приватность</h2>
+    <p>Всё, что вы вводите в чат, может сохраниться. Имя, адрес, проблемы со здоровьем — это не то, чем стоит делиться с алгоритмом.</p>
+    <div class="card">
+      <strong>Правило:</strong> перед отправкой запроса уберите всё, без чего ИИ может ответить. Вместо «Меня зовут Сэм, я живу там-то, во сколько выйти?» — «Поездка занимает 30 минут. Во сколько выйти, чтобы быть в 14:00?»
+    </div>
+    <p><strong>Особенно осторожно:</strong> с ChatGPT, DeepSeek и GigaChat — они сохраняют историю диалогов и могут использовать её для обучения. Алиса и Siri тоже слышат ваши запросы.</p>
+  </section>
+
+  <section>
+    <div class="num">04</div>
+    <h2>Риск: дезинформация</h2>
+    <p>ИИ может выдумать факт, книгу, цитату. Если ответ важен для учёбы или жизни — <span class="accent">проверьте его в другом источнике</span>.</p>
+    <div class="card">
+      <strong>Важно:</strong> просьба к той же модели «дай ссылку» не всегда помогает — она может выдумать и ссылку.
+    </div>
+  </section>
+
+  <section>
+    <div class="num">05</div>
+    <h2>Риск: авторство</h2>
+    <p>Сгенерированный текст — не ваш текст. Выдавать его за свой в школе нельзя, а по закону такой контент требует маркировки.</p>
+    <div class="card">
+      <strong>Правило:</strong> используйте ИИ для черновиков и идей, но финальную работу пишите сами. Если не можете объяснить написанное своими словами — вы этим не овладели.
+    </div>
+  </section>
+
+  <section>
+    <div class="num">06</div>
+    <h2>Проверка: где ваше слабое место?</h2>
+    <p>Ответьте себе на три вопроса:</p>
+    <ul>
+      <li>Проверяю ли я ответы ИИ?</li>
+      <li>Отправляю ли личные данные?</li>
+      <li>Знаю ли, что диалог сохраняется?</li>
+    </ul>
+    <p>Если хотя бы один ответ «нет» — перечитайте секции выше.</p>
+  </section>
+
+  <section>
+    <div class="num">07</div>
+    <h2>Чек-лист безопасного запроса</h2>
+    <p>Отмечайте пункты прямо на странице:</p>
+    <ul class="checklist">
+      <li onclick="this.classList.toggle('done')">Убрал из запроса имя, адрес и всё, без чего можно обойтись</li>
+      <li onclick="this.classList.toggle('done')">Сформулировал вопрос так, чтобы не раскрывать лишнего</li>
+      <li onclick="this.classList.toggle('done')">Получив ответ, спросил себя: «Откуда я могу это знать наверняка?»</li>
+      <li onclick="this.classList.toggle('done')">Если ответ важен — проверил в другом источнике</li>
+      <li onclick="this.classList.toggle('done')">Очистил историю диалогов в настройках сервиса</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="num">08</div>
+    <h2>Главное</h2>
+    <div class="big">Помощник,<br>а не замена</div>
+    <p style="text-align:center;">ИИ — инструмент, как электричество или интернет. Он помогает, но требует осторожного обращения. Ответственность за то, что вы делаете с его ответом, остаётся на вас.</p>
+    <div class="qr-box">
+      <p><strong>Откройте эту памятку по QR-коду</strong></p>
+      <p>Вставьте сюда картинку QR-кода (инструкция ниже)</p>
+    </div>
+  </section>
+
+</div>
+
+<div class="footer">
+  <div class="container">
+    <p>Памятка создана в рамках индивидуального проекта по информатике</p>
+    <p>Гиззатуллин Таир Маратович, 9-2 класс, школа №277, Санкт-Петербург, 2026</p>
+  </div>
+</div>
+
+</body>
+</html>
